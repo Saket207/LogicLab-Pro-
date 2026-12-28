@@ -1,14 +1,17 @@
-# 🔌 Logic Gate Simulator
+# 🔌 LogicLab Pro
 
-An interactive web application for learning digital logic and Boolean algebra through hands-on circuit
+An interactive web application for learning digital logic and Boolean algebra through hands-on circuit building.
 
-<img width="2856" height="1363" alt="Screenshot 2025-12-12 225921" src="https://github.com/user-attachments/assets/09ed89e5-0d1a-48d8-b79b-dcead641f4e8" />
- building.
+**Patent published:** Indian Patent Office, No. 202641035966 (real-time Boolean synthesis).
 
-
+<img alt="LogicLab Pro circuit editor" src="https://github.com/user-attachments/assets/09ed89e5-0d1a-48d8-b79b-dcead641f4e8" />
 
 ![React](https://img.shields.io/badge/React-18.2.0-blue.svg)
 ![Vite](https://img.shields.io/badge/Vite-4.4.5-purple.svg)
+
+## 🎬 Demo
+
+https://github.com/user-attachments/assets/d4896771-1280-4e55-86d0-43aaa59a54a0
 
 ## 🌟 Features
 
@@ -44,10 +47,10 @@ An interactive web application for learning digital logic and Boolean algebra th
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/logic-gate-simulator.git
+git clone https://github.com/Saket207/LogicLab-Pro-.git
 
 # Navigate to project directory
-cd logic-gate-simulator
+cd LogicLab-Pro-
 
 # Install dependencies
 npm install
@@ -55,10 +58,6 @@ npm install
 # Start development server
 npm run dev
 ```
-STEPS ARE
-cd logic-gate-simulator
-npm install
-npm run dev
 
 ### Production Build
 ```bash
@@ -143,14 +142,7 @@ src/
 - `src/components/TeacherDashboard.jsx` - Educational tools
 - `src/components/RealWorldPopup.jsx` - Real-world examples
 
-- VIDEO PREVIEW
-- 
-
-
-
-https://github.com/user-attachments/assets/d4896771-1280-4e55-86d0-43aaa59a54a0
-
-Educational Standards Alignment
+## 📚 Educational Standards Alignment
 
 ### STEM Concepts Covered
 - **🔬 Science**: Understanding electrical circuits and digital systems
